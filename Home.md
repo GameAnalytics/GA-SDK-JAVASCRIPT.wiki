@@ -1,6 +1,6 @@
-![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) GA-SDK-COCOS2D
+![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) GA-SDK-JAVASCRIPT
 ==================================
-Documentation for the GameAnalytics SDK for **Cocos2D**.
+Documentation for the GameAnalytics SDK for **JavaScript**.
 
 >:bulb:  
 > Do you have your game registered at the GameAnalytics website?  
