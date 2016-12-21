@@ -10,7 +10,6 @@ ga.GameAnalytics.initialize("[game key]", "[secret key]");
 > Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
 
 <br>
-###JS
 Below is a common example of the code placed in a script lets call it **main.js**.
 
 ``` javascript
