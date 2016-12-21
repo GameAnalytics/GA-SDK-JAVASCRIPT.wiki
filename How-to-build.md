@@ -21,6 +21,15 @@ gulp
 
 This will build **GameAnalytics.d.ts** (declaration file), **GameAnalytics.debug.js** (includes sourcemap, not uglified), **GameAnalytics.js** (logging included, uglified, around 60Kb in size) and **GameAnalytics.min.js** (no logging included, uglified, around 48Kb in size).
 
+Alternatively you can just build one of the targets by running one of these commands:
+
+``` shell
+gulp normal
+gulp debug
+gulp mini
+gulp declaration
+```
+
 ###Testing
 To run the test, run:
 
