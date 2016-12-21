@@ -1,6 +1,7 @@
 Business events are used to track real-money transactions.
 
 <br>
+
 Field            | Type    | Description | Example
 :--------------- | :------ | :------------- | :----------
 currency         | string  | Currency code in ISO 4217 format.<br>  [http://openexchangerates.org/currencies.json](http://openexchangerates.org/currencies.json) | USD
