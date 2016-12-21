@@ -10,9 +10,9 @@ Short messages will be output when enabled explaining when some action is being 
 
 Enable info log when implementing the SDK - remember to **turn it off** in production!
 
-- **C++**: `gameanalytics::cocos2d::GameAnalytics::setEnabledInfoLog(true);`
-- **JS**: `ga.GameAnalytics.setEnabledInfoLog(true);`
-- **Lua**: `ga.GameAnalytics:setEnabledInfoLog(true)`
+``` javascript
+ga.GameAnalytics.setEnabledInfoLog(true);
+```
 
 ``` ShellSession
  Info/GameAnalytics: Add DESIGN event: {eventId:someEvent, value:0}
@@ -26,24 +26,13 @@ Console output when each event is added (all fields) in JSON string format. This
 
 Enable verbose log when troubleshooting events.
 
-- **C++**: `gameanalytics::cocos2d::GameAnalytics::setEnabledVerboseLog(true);`
-- **JS**: `ga.GameAnalytics.setEnabledVerboseLog(true);`
-- **Lua**: `ga.setEnabledVerboseLog(true)`
+``` javascript
+ga.GameAnalytics.setEnabledVerboseLog(true);
+```
 
 This can result in a lot of text. When troubleshooting/debugging events it is therefore recommended to enable/disable when performing the action that need inspection.
 
 Troubleshooting example.
-####C++
-``` c++
- // enable verbose log
- gameanalytics::cocos2d::GameAnalytics::setEnabledVerboseLog(true);
- // add event you need to troubleshoot / inspect
- gameanalytics::cocos2d::GameAnalytics::addDesignEvent("Some:Event", 100);
- // disable verbose log 
- gameanalytics::cocos2d::GameAnalytics::setEnabledVerboseLog(false);
-```
-
-####JS
 ``` javascript
  // enable verbose log
  ga.GameAnalytics.setEnabledVerboseLog(true);
@@ -51,16 +40,6 @@ Troubleshooting example.
  ga.GameAnalytics.addDesignEvent("Some:Event", 100);
  // disable verbose log 
  ga.GameAnalytics.setEnabledVerboseLog(false);
-```
-
-####Lua
-``` lua
- -- enable verbose log
- ga.GameAnalytics:setEnabledVerboseLog(true)
- -- add event you need to troubleshoot / inspect
- ga.GameAnalytics:addDesignEvent("Some:Event", 100)
- -- disable verbose log 
- ga.GameAnalytics:setEnabledVerboseLog(false)
 ```
 
 <br><br>
