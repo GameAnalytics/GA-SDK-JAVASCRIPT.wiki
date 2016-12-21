@@ -11,7 +11,7 @@ ga.GameAnalytics.addErrorEvent(ga.EGAErrorSeverity.Debug, "Something went bad in
 
 Field         | Type     | Description    | Example
 :------------ | :------- | :------------- | :-----------
-severity      | enum     | Severity of error | gameanalytics::cocos2d::EGAErrorSeverity::Debug<br>ga.EGAErrorSeverity.Info<br> ga.EGAErrorSeverity.Warning<br>ga.EGAErrorSeverity.Error<br>ga.EGAErrorSeverity.Critical  
+severity      | enum     | Severity of error | ga.EGAErrorSeverity.Debug<br>ga.EGAErrorSeverity.Info<br> ga.EGAErrorSeverity.Warning<br>ga.EGAErrorSeverity.Error<br>ga.EGAErrorSeverity.Critical  
 message       | string   | Error message (can be null) | "Error when entering level12"
  
 <br>
