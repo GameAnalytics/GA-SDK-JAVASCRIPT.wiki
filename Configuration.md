@@ -11,7 +11,7 @@ The **configuration phase** happens **before initialization** is called. The ava
 Build is used to specify the current version of your game. Specify it using a string. Recommended to use a 3 digit version like [major].[minor].[patch] 
 
 ``` javascript
-ga.GameAnalytics.configureBuild("android 1.0.0");`
+ga.GameAnalytics.configureBuild("android 1.0.0");
 ```
 
 <br>
@@ -24,7 +24,7 @@ Sometimes it is useful to supply this user_id manually - for example if you down
 Note that if you introduce this into a game that is already deployed (using the automatic id) it will start counting existing users as **new users** and your metrics will be affected. Use this from the start of the app lifetime when you need. 
 
 ``` javascript
-ga.GameAnalytics.configureUserId("user1234567879");`
+ga.GameAnalytics.configureUserId("user1234567879");
 ```
 
 <br>
