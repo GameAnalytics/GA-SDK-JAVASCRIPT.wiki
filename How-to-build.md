@@ -11,7 +11,15 @@ Run the following command to install all **devDependencies**:
 npm install
 ```
 
-All source code (Typescript) is located in **src** and distribution files are located in **dist**.
+All source code (Typescript) is located in **src** and resulting distribution files from building are placed in **dist**.
+
+To build run:
+
+``` shell
+gulp
+```
+
+This will build **GameAnalytics.d.ts** (declaration file), **GameAnalytics.debug.js** (includes sourcemap, not uglified), **GameAnalytics.js** (logging included, uglified, around 60Kb in size) and **GameAnalytics.min.js** (no logging included, uglified, around 48Kb in size).
 
 <br><br>
 [**NEXT &nbsp;→**](Using the SDK)
