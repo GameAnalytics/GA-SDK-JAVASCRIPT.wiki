@@ -10,9 +10,9 @@ The **configuration phase** happens **before initialization** is called. The ava
 
 Build is used to specify the current version of your game. Specify it using a string. Recommended to use a 3 digit version like [major].[minor].[patch] 
 
-- **C++**: `gameanalytics::cocos2d::GameAnalytics::configureBuild("android 1.0.0");`
-- **JS**: `ga.GameAnalytics.configureBuild("android 1.0.0");`
-- **Lua**: `ga.GameAnalytics:configureBuild("android 1.0.0")`
+``` javascript
+ga.GameAnalytics.configureBuild("android 1.0.0");`
+```
 
 <br>
 **Custom userId**
@@ -23,9 +23,9 @@ Sometimes it is useful to supply this user_id manually - for example if you down
 <br>
 Note that if you introduce this into a game that is already deployed (using the automatic id) it will start counting existing users as **new users** and your metrics will be affected. Use this from the start of the app lifetime when you need. 
 
-- **C++**: `gameanalytics::cocos2d::GameAnalytics::configureUserId("user1234567879");`
-- **JS**: `ga.GameAnalytics.configureUserId("user1234567879");`
-- **Lua**: `ga.configureUserId("user1234567879")`
+``` javascript
+ga.GameAnalytics.configureUserId("user1234567879");`
+```
 
 <br>
 **Specifying allowed values**
@@ -37,56 +37,12 @@ For certain types it is required to define a whitelist containing possible uniqu
 > Processing many unique dimension values can be taxing for our servers. A few games with a poor implementation can seriously increase our cost and affect stability. Games will be blocked if they submit too many unique dimension values. We have this configuration requirement to guide users into planning what dimension values can be used.
 
 <br>
-####C++
-``` c++
-{
-    std::vector<std::string> list;
-    list.push_back("gems");
-    list.push_back("gold");
-    gameanalytics::cocos2d::GameAnalytics::configureAvailableResourceCurrencies(list);
-}
-{
-    std::vector<std::string> list;
-    list.push_back("boost");
-    list.push_back("lives");
-    gameanalytics::cocos2d::GameAnalytics::configureAvailableResourceItemTypes(list);
-}
-{
-    std::vector<std::string> list;
-    list.push_back("ninja");
-    list.push_back("samurai");
-    gameanalytics::cocos2d::GameAnalytics::configureAvailableCustomDimensions01(list);
-}
-{
-    std::vector<std::string> list;
-    list.push_back("whale");
-    list.push_back("dolphin");
-    gameanalytics::cocos2d::GameAnalytics::configureAvailableCustomDimensions02(list);
-}
-{
-    std::vector<std::string> list;
-    list.push_back("horde");
-    list.push_back("alliance");
-    gameanalytics::cocos2d::GameAnalytics::configureAvailableCustomDimensions03(list);
-}
-```
-
-####JS
 ``` javascript
 ga.GameAnalytics.configureAvailableResourceCurrencies(["gems", "gold"]);
 ga.GameAnalytics.configureAvailableResourceItemTypes(["boost", "gold"]);
 ga.GameAnalytics.configureAvailableCustomDimensions01(["ninja", "samurai"]);
 ga.GameAnalytics.configureAvailableCustomDimensions02(["whale", "dolphin"]);
 ga.GameAnalytics.configureAvailableCustomDimensions03(["horde", "alliance"]);
-```
-
-####Lua
-``` lua
-ga.GameAnalytics:configureAvailableResourceCurrencies({"gems", "gold"})
-ga.GameAnalytics:configureAvailableResourceItemTypes({"boost", "gold"})
-ga.GameAnalytics:configureAvailableCustomDimensions01({"ninja", "samurai"})
-ga.GameAnalytics:configureAvailableCustomDimensions02({"whale", "dolphin"})
-ga.GameAnalytics:configureAvailableCustomDimensions03({"horde", "alliance"})
 ```
 
 <br>
