@@ -2,144 +2,19 @@ To download the SDK use this link or use the **Download ZIP** button from the re
 
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](https://github.com/GameAnalytics/GA-SDK-COCOS2D/archive/master.zip)
 
-Unzip the downloaded .zip and place folders in your Cocos2D project as described below.
+Unzip the downloaded .zip and include this in your project:
 
-- [C++](#c)
-- [JS](#js)
-- [Lua](#lua)
-
-C++
----
-###Copying files
-Copy all the files/folders inside the **Classes** folder and paste them here:
-
-- **[CPP_PROJECT_ROOT_FOLDER]/Classes**
-
-<br>
-Copy the **gameanalytics** folder found inside the **proj.android-studio/app/jni** and paste it here:
-
-- **[CPP_PROJECT_ROOT_FOLDER]/proj.android-studio/app/jni** 
-
-<br>
-Copy all the files inside the **proj.ios_mac/ios** folder and paste them here:
-
-- **[CPP_PROJECT_ROOT_FOLDER]/proj.ios_mac/ios**
-
-<br>
-Copy all the files inside the **proj.ios_mac/mac** folder and paste them here:
-
-- **[CPP_PROJECT_ROOT_FOLDER]/proj.ios_mac/mac**
-
-<br>
-Copy the **libs** folder inside the **proj.win32** folder and paste it here:
-
-- **[CPP_PROJECT_ROOT_FOLDER]/proj.win32**
-
-<br>
-Copy the **libs** folder inside the **proj.win10** folder and paste it here:
-
-- **[CPP_PROJECT_ROOT_FOLDER]/proj.win10/[WIN10_PROJECT_NAME]**
-
-JS
---- 
-
-###Copying files
-Copy all the files inside the **js/src** folder and paste it here:
-
-- **[JS_PROJECT_ROOT_FOLDER]/src**
-
-<br>
-Copy all the files/folders inside the **js/frameworks/runtime-src/Classes** folder and paste them here:
-
-- **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/Classes**
-
-<br>
-Copy the **gameanalytics** folder found inside the **proj.android-studio/app/jni** and paste it here:
-
-- **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.android-studio/app/jni** 
-
-<br>
-Copy all the files inside the **proj.ios_mac/ios** folder and paste them here:
-
-- **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-srcproj.ios_mac/ios**
-
-<br>
-Copy all the files inside the **/proj.ios_mac/mac** folder and paste them here:
-
-- **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-srcproj.ios_mac/mac**
-
-<br>
-Copy the **libs** folder inside the **proj.win32** folder and paste it here:
-
-- **[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.win32**
-
-<br>
-###Modifying files
-####[JS_PROJECT_ROOT_FOLDER]/project.json
-
-Add the following line in the **jsList** section:
-
-- "src/ga_enums.js"
-
-<br>
-####[JS_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/Classes/AppDelegate.cpp
-Include the following header:
-
-``` c++
-#include "jsbindings/GameAnalyticsJS.hpp"
+``` html
+<script src="/path/to/GameAnalytics.js" />
 ```
 
-Add the following line in the **applicationDidFinishLaunching()** method:
+or
 
-``` c++
-sc->addRegisterCallback(register_all_GameAnalyticsJS);
+``` html
+<script src="/path/to/GameAnalytics.min.js" />
 ```
 
-Lua
----
-###Copying files
-Copy all the files inside the **lua/src** folder and paste it here:
-
-- **[LUA_PROJECT_ROOT_FOLDER]/src**
-
-<br>
-Copy all the files/folders inside the **lua/frameworks/runtime-src/Classes** folder and paste them here:
-
-- **[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/Classes**
-
-<br>
-Copy the **gameanalytics** folder found inside the **proj.android-studio/app/jni** and paste it here:
-
-- **[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.android-studio/app/jni** 
-
-<br>
-Copy all the files inside the **proj.ios_mac/ios** folder and paste them here:
-
-- **[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-srcproj.ios_mac/ios**
-
-<br>
-Copy all the files inside the **/proj.ios_mac/mac** folder and paste them here:
-
-- **[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-srcproj.ios_mac/mac**
-
-<br>
-Copy the **libs** folder inside the **proj.win32** folder and paste it here:
-
-- **[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/proj.win32**
-
-###Modifying files
-####[LUA_PROJECT_ROOT_FOLDER]/frameworks/runtime-src/Classes/AppDelegate.cpp
-Include the following header:
-
-``` c++
-#include "luabindings/GameAnalyticsLua.hpp"
-```
-
-Add the following line in the **applicationDidFinishLaunching()** method:
-
-``` c++
-register_all_GameAnalyticsLua(L);
-```
+**GameAnalytics.js** includes local logging to the console and is 60Kb in size, while **GameAnalytics.min.js** is without logging and is 48Kb in size. It is recommended to start out with using **GameAnalytics.js** to quickly if you have instrumented the SDK correctly to send events and then you can switch to **GameAnalytics.min.js** in production if you need to save the extra kilobytes.
 
 <br><br>
-[**NEXT &nbsp;→**](Configure Android Studio)
+[**NEXT &nbsp;→**](How to build)
