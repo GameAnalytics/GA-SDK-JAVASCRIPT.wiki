@@ -17,7 +17,8 @@ Once step 1 & 2 is done you can add events at different parts of the game code w
 
 Remember to add this line to the html file whenever you need to call the SDK.
 ``` html
-<script src="/path/to/GameAnalytics.js" /> <!-- or <script src="/path/to/GameAnalytics.min.js" /> -->
+<script src="/path/to/GameAnalytics.js" /> 
+<!-- or <script src="/path/to/GameAnalytics.min.js" /> -->
 ```
 
 <br><br>
