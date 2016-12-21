@@ -5,9 +5,9 @@ When the player then finishes the attempt a **fail** or **complete** event shoul
 
 Add a progression **start** event.
 
-- **C++**: `gameanalytics::cocos2d::GameAnalytics::addProgressionEvent(gameanalytics::cocos2d::EGAProgressionStatus::Start, "world01", "stage01", "level01");`
-- **JS**: `ga.GameAnalytics.addProgressionEvent(ga.EGAProgressionStatus.Start, "world01", "stage01", "level01");`
-- **Lua**: `ga.GameAnalytics:addProgressionEvent(ga.EGAProgressionStatus.Start, "world01", "stage01", "level01")`
+``` javascript
+ga.GameAnalytics.addProgressionEvent(ga.EGAProgressionStatus.Start, "world01", "stage01", "level01");
+```
 
 It is not required to use all 3 if your game does not have them.<br>
 * progression01
@@ -18,7 +18,7 @@ It is not required to use all 3 if your game does not have them.<br>
 
 Field         | Type     | Description | Example
 :------------ | :------- | :------------- | :-----------
-progressionStatus    | enum     | Status of added progression | gameanalytics::cocos2d::EGAProgressionStatus::Start gameanalytics::cocos2d::EGAProgressionStatus::Fail gameanalytics::cocos2d::EGAProgressionStatus::Complete
+progressionStatus    | enum     | Status of added progression | ga.EGAProgressionStatus.Start ga.EGAProgressionStatus.Fail ga.EGAProgressionStatus.Complete
 progression01        | string   | Required progression location. | World01 
 progression02        | string   | Not required. Use if needed. | Stage01
 progression03        | string   | Not required. Use if needed. | Level01
