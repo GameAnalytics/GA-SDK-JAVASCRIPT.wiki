@@ -11,4 +11,4 @@ Run the following command to install all **devDependencies**:
 npm install
 ```
 
-All source code (Typescript) is located in **src**.
+All source code (Typescript) is located in **src** and distribution files are located in **dist**.
