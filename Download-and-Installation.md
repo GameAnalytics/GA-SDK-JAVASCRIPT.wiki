@@ -2,7 +2,7 @@ To download the SDK use this link or use the **Download ZIP** button from the re
 
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](https://github.com/GameAnalytics/GA-SDK-COCOS2D/archive/master.zip)
 
-Unzip the downloaded .zip and include this in your project:
+Unzip the downloaded .zip and include this in your project (the files are located in the **dist** folder):
 
 ``` html
 <script src="/path/to/GameAnalytics.js" />
