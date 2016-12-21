@@ -14,4 +14,4 @@ npm install
 All source code (Typescript) is located in **src** and distribution files are located in **dist**.
 
 <br><br>
-[**NEXT &nbsp;→**](How to build)
+[**NEXT &nbsp;→**](Using the SDK)
