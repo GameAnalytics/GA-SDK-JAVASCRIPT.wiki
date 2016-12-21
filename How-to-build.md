@@ -1,5 +1,5 @@
 > :information_source: <br>
-> You only need to read this page is your are interested in modifying and building the SDK from Typescript source.
+> You only need to read this page is your are interested in modifying and building the SDK from Typescript source. If you aren't you can skip this page.
 
 ###Dependencies
 * Node.js
