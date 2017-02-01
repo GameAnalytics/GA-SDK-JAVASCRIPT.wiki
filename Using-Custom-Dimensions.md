@@ -11,7 +11,7 @@ During the game it is possible to set the **active** value for each custom dimen
 
 Setting each custom dimension. To reset a set custom dimension simply just set it to empty string.
 
-``` javscript
+``` javascript
 ga.GameAnalytics.setCustomDimension01("ninja");
 ga.GameAnalytics.setCustomDimension02("dolphin");
 ga.GameAnalytics.setCustomDimension03("horde");
