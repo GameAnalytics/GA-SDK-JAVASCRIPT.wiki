@@ -18,7 +18,7 @@ or
 
 ###npm
 
-If you use Node.js you can also install the SDK via npm:
+If you use node modules you can also install the SDK via npm:
 
 ``` shell
 npm install gameanalytics
