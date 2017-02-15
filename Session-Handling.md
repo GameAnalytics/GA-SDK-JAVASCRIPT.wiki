@@ -1,9 +1,5 @@
 Sessions are the concept of a user spending focused time in your game - from game launch to the user leaving the game.
 
-On Android a new session will start once the game is launched (or when the app is "resuming"). A session will end once the game is going to homescreen (or is not visible anymore).
-
-On iOS a new session will start once the game is launched (or when the app is "going to foreground"). A session will end once the game is "going to background".
-
 **Session start**
  1. Generate new session.
  2. Add a session start event (a "user" event).
