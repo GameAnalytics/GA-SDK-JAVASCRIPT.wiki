@@ -20,9 +20,9 @@ Field         | Type     | Description | Example
 :------------ | :------- | :------------- | :-----------
 progressionStatus    | enum     | Status of added progression | ga.EGAProgressionStatus.Start ga.EGAProgressionStatus.Fail ga.EGAProgressionStatus.Complete
 progression01        | string   | Required progression location. | World01 
-progression02        | string   | Not required (set to empty string if not needed). Use if needed. | Stage01
-progression03        | string   | Not required (set to empty string if not needed). Use if needed. | Level01
-score                | integer  | An optional score when a user **completes** or **fails** a progression attempt. | 1023
+progression02        | string   | Not required. Use if needed. | Stage01
+progression03        | string   | Not required. Use if needed. | Level01
+score                | integer  | An optional score when a user **completes** or **fails** a progression attempt. Remember to set progression02 and/or progression03 if they are not used when using score parameter. | 1023
 
 <br>
 > :information_source:  
