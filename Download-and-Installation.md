@@ -16,7 +16,7 @@ or
 
 **GameAnalytics.js** includes local logging to the console and is 60Kb in size, while **GameAnalytics.min.js** is without logging and is 48Kb in size. It is recommended to start out with using **GameAnalytics.js** to quickly if you have instrumented the SDK correctly to send events and then you can switch to **GameAnalytics.min.js** in production if you need to save the extra kilobytes.
 
-###npm
+### npm
 
 If you use Node.js you can also install the SDK via npm:
 
@@ -32,5 +32,6 @@ var ga = require('gameanalytics');
 ga.GameAnalytics.setEnabledInfoLog(true);
 ```
 
-<br><br>
-[**NEXT &nbsp;→**](How to build)
+&nbsp;
+
+[**NEXT &nbsp;→**](How-to-build)
