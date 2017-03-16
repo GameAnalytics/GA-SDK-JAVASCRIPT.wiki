@@ -7,8 +7,10 @@ Documentation for the GameAnalytics SDK for **JavaScript**.
 > Head over [here](http://go.gameanalytics.com/signup) and get your game keys!
 
 <br>
-For more information about the **GameAnalytics** service please read our [support](http://support.gameanalytics.com/hc) pages.<br>
+For more information about the **GameAnalytics** service please read our [support](http://support.gameanalytics.com/hc) pages.
+
 If you have any feedback / questions / bugreports then please do not hesitate to [contact](http://support.gameanalytics.com/hc/en-us/requests/new) our friendly support ninjas. :couple: 
 
-<br><br>
+&nbsp;
+
 [**NEXT &nbsp;→**](Download and Installation)
