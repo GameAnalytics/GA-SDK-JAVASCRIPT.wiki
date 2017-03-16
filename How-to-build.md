@@ -1,7 +1,7 @@
-> :information_source: <br>
+> :information_source:   
 > You only need to read this page is your are interested in modifying and building the SDK from Typescript source. If you aren't you can skip this page.
 
-###Dependencies
+### Dependencies
 * Node.js
 * Gulp
 
@@ -30,12 +30,13 @@ gulp mini
 gulp declaration
 ```
 
-###Testing
+### Testing
 To run the test, run:
 
 ``` shell
 gulp test
 ```
 
-<br><br>
-[**NEXT &nbsp;→**](Using the SDK)
+&nbsp;
+
+[**NEXT &nbsp;→**](Using-the-SDK)
