@@ -42,5 +42,6 @@ Troubleshooting example.
  ga.GameAnalytics.setEnabledVerboseLog(false);
 ```
 
-<br><br>
-[**NEXT &nbsp;→**](Verify Implementation)
+&nbsp;
+
+[**NEXT &nbsp;→**](Verify-Implementation)
