@@ -1,6 +1,6 @@
 Business events are used to track real-money transactions.
 
-<br>
+&nbsp;
 
 Field            | Type    | Description | Example
 :--------------- | :------ | :------------- | :----------
@@ -10,14 +10,17 @@ itemType         | string  | The type / category of the item. | GoldPacks
 itemId           | string  | Specific item bought. | 1000GoldPack
 cartType         | string  | The game location of the purchase.<br>Max 10 unique values.| EndOfLevel
 
-<br>
+&nbsp;
+
 ``` javascript
  ga.GameAnalytics.addBusinessEvent("[currency]", [amount], "[itemType]", "[itemId]", "[cartType]");
 ``` 
 
-<br>
+&nbsp;
+
 > :information_source:  
 > For more information regarding business events go [here](http://www.gameanalytics.com/docs/ga-data/).
 
-<br><br>
-[**NEXT &nbsp;→**](Resource Event)
+&nbsp;
+
+[**NEXT &nbsp;→**](Resource-Event)
