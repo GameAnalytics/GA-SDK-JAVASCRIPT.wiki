@@ -30,6 +30,13 @@ gulp mini
 gulp declaration
 ```
 
+### No logging included
+If you want to build the mini-release without logging included to save on the build size you can add the **--nologging** argument:
+
+``` shell
+gulp mini --nologging
+```
+
 ### Testing
 To run the test, run:
 
