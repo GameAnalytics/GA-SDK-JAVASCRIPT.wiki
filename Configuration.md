@@ -37,7 +37,7 @@ For certain types it is required to define a whitelist containing possible uniqu
 
 ``` javascript
 ga.GameAnalytics.configureAvailableResourceCurrencies(["gems", "gold"]);
-ga.GameAnalytics.configureAvailableResourceItemTypes(["boost", "gold"]);
+ga.GameAnalytics.configureAvailableResourceItemTypes(["boost", "lives"]);
 ga.GameAnalytics.configureAvailableCustomDimensions01(["ninja", "samurai"]);
 ga.GameAnalytics.configureAvailableCustomDimensions02(["whale", "dolphin"]);
 ga.GameAnalytics.configureAvailableCustomDimensions03(["horde", "alliance"]);
