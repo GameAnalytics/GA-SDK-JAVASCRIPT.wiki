@@ -13,26 +13,35 @@ During the game it is possible to set information about your users that will the
 Set gender.
 
 ``` javascript
-ga.GameAnalytics.setGender(ga.EGAGender.Female);
+<!-- Traditional way -->
+gameanalytics.GameAnalytics.setGender(gameanalytics.EGAGender.Female);
+<!-- Command queue -->
+GameAnalytics("setGender", "Female");
 ```
 
 Set birthyear.
 
 ``` javascript
-ga.GameAnalytics.setBirthYear(1980);
+<!-- Traditional way -->
+gameanalytics.GameAnalytics.setBirthYear(1980);
+<!-- Command queue -->
+GameAnalytics("setBirthYear", 1980);
 ```
 
 Set Facebook ID.
 
 ``` javascript
-ga.GameAnalytics.setFacebookId("123456789012345");
+<!-- Traditional way -->
+gameanalytics.GameAnalytics.setFacebookId("123456789012345");
+<!-- Command queue -->
+GameAnalytics("setFacebookId", "123456789012345");
 ```
 
 &nbsp;
 
 Field        | Type     | Description | Example 
 :------------| :------- | :------------- | :---------
-gender       | string   | Gender of player. | ga.EGAGender.Female,  ga.EGAGender.Male
+gender       | string   | Gender of player. | gameanalytics.EGAGender.Female,  gameanalytics.EGAGender.Male
 birthYear    | integer   | The year the player was born. | 1980
 facebookId   | string   | Facebook Id of the player. | 123456789012345
 
