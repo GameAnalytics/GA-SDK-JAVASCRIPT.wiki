@@ -27,9 +27,9 @@ npm install gameanalytics
 And use it like this:
 
 ``` javascript
-var ga = require('gameanalytics');
+var gameanalytics = require('gameanalytics');
 
-ga.GameAnalytics.setEnabledInfoLog(true);
+gameanalytics .GameAnalytics.setEnabledInfoLog(true);
 ```
 
 ### The JavaScript GA snippet
