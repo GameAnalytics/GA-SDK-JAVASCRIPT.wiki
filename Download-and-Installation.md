@@ -51,7 +51,7 @@ The above code does four main things:
 1. Creates a **<script>** element that starts asynchronously downloading the GameAnalytics.js JavaScript library from **http://download.gameanalytics.com/js/GameAnalytics.js**
 2. Initializes a global **GameAnalytics** function (called the GameAnalytics() command queue) that allows you to schedule commands to be run once the GameAnalytics.js library is loaded and ready to go.
 3. Adds a command to the **GameAnalytics()** command queue to enable info logging.
-4. Adds another command to the **GameAnalytics()** command queue to initialize the SDK.
+4. Adds another command to the **GameAnalytics()** command queue to initialize the SDK (replace **GAME_KEY** and **SECRET_KEY** with your actual keys).
 
 &nbsp;
 
