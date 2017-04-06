@@ -71,4 +71,4 @@ GameAnalytics("initialize", "GAME_KEY", "SECRET_KEY");
 
 &nbsp;
 
-[**NEXT &nbsp;→**](How-to-build)
+[**NEXT &nbsp;→**](GameAnalytics-command-queue)
