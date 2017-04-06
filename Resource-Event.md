@@ -7,24 +7,39 @@ Resource events are used to register the flow of your in-game economy (virtual c
 **source** (add) Gem currency from an in-app purchase.
 
 ``` javascript
-ga.GameAnalytics.addResourceEvent(ga.EGAResourceFlowType.Source, "Gems", 400, "IAP", "Coins400");
+<!-- Tradional way -->
+gameanalytics.GameAnalytics.addResourceEvent(gameanalytics.EGAResourceFlowType.Source, "Gems", 400, "IAP", "Coins400");
+<!-- Command queue -->
+GameAnalytics("addResourceEvent", "Source", "Gems", 400, "IAP", "Coins400");
 ```
 
 **sink** (subtract) Gem currency to buy an item.
 ``` javascript
-ga.GameAnalytics.addResourceEvent(ga.EGAResourceFlowType.Source, "Gems", 400, "IAP", "Coins400");
+<!-- Tradional way -->
+gameanalytics.GameAnalytics.addResourceEvent(gameanalytics.EGAResourceFlowType.Sink, "Gems", 400, "IAP", "Coins400");
+<!-- Command queue -->
+GameAnalytics("addResourceEvent", "Sink", "Gems", 400, "IAP", "Coins400");
 ```
 
 **sink** (subtract) Gem currency to **source** (buy) some amount of another virtual currency (BeamBooster).
 ``` javascript
-ga.GameAnalytics.addResourceEvent(ga.EGAResourceFlowType.Sink, "Gems", 100, "Boosters", "BeamBooster5Pack");
+<!-- Tradional way -->
+gameanalytics.GameAnalytics.addResourceEvent(ga.EGAResourceFlowType.Sink, "Gems", 100, "Boosters", "BeamBooster5Pack");
 
-ga.GameAnalytics.addResourceEvent(ga.EGAResourceFlowType.Source, "BeamBooster", 5, "Gems", "BeamBooster5Pack");
+gameanalytics.GameAnalytics.addResourceEvent(ga.EGAResourceFlowType.Source, "BeamBooster", 5, "Gems", "BeamBooster5Pack");
+
+<!-- Command queue -->
+GameAnalytics("addResourceEvent", "Sink", "Gems", 100, "Boosters", "BeamBooster5Pack");
+
+GameAnalytics("addResourceEvent", "Source", "BeamBooster", 5, "Gems", "BeamBooster5Pack");
 ````
 
 **sink** (subtract) 3 BeamBooster currency that were used during a level.
 ``` javascript
-ga.GameAnalytics.addResourceEvent(ga.EGAResourceFlowType.Sink, "BeamBooster", 3, "Gameplay", "BeamBooster5Pack");
+<!-- Tradional way -->
+gameanalytics.GameAnalytics.addResourceEvent(ga.EGAResourceFlowType.Sink, "BeamBooster", 3, "Gameplay", "BeamBooster5Pack");
+<!-- Command queue -->
+GameAnalytics("addResourceEvent", "Sink", "BeamBooster", 3, "Gameplay", "BeamBooster5Pack");
 ```
 
 &nbsp;
