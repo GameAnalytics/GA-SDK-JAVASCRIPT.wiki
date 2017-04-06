@@ -8,14 +8,20 @@ Every game is special. Therefore some needed events might not be covered by our 
 To add a design event call the following method.
 
 ``` javascript
-ga.GameAnalytics.addDesignEvent("Kill:Sword:Robot");
+<!-- Traditional way -->
+gameanalytics.GameAnalytics.addDesignEvent("Kill:Sword:Robot");
+<!-- Command queue -->
+GameAnalytics("addDesignEvent", "Kill:Sword:Robot");
 ```
 
 It is also possible to add a float value to the event.  
 This will (in addition to **count**) make the **mean** and **sum** aggregation available in the tool.
 
 ``` javascript
-ga.GameAnalytics.addDesignEvent("BossFights:FireLord:KillTimeUsed", 234);
+<!-- Traditional way -->
+gameanalytics.GameAnalytics.addDesignEvent("BossFights:FireLord:KillTimeUsed", 234);
+<!-- Command queue -->
+GameAnalytics("addDesignEvent", "BossFights:FireLord:KillTimeUsed", 234);
 ```
 &nbsp;
 
