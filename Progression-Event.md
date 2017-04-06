@@ -6,7 +6,8 @@ When the player then finishes the attempt a **fail** or **complete** event shoul
 Add a progression **start** event.
 
 ``` javascript
-ga.GameAnalytics.addProgressionEvent(ga.EGAProgressionStatus.Start, "world01", "stage01", "level01");
+<!-- Traditional way -->
+gameanalytics.GameAnalytics.addProgressionEvent(gameanalytics.EGAProgressionStatus.Start, "world01", "stage01", "level01");
 ```
 
 It is not required to use all 3 if your game does not have them.<br>
