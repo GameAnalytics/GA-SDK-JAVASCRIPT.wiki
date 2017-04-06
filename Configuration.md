@@ -25,7 +25,10 @@ Sometimes it is useful to supply this user_id manually - for example if you down
 Note that if you introduce this into a game that is already deployed (using the automatic id) it will start counting existing users as **new users** and your metrics will be affected. Use this from the start of the app lifetime when you need. 
 
 ``` javascript
-ga.GameAnalytics.configureUserId("user1234567879");
+<!-- Traditional way -->
+gameanalytics.GameAnalytics.configureUserId("user1234567879");
+<!-- Command queue -->
+GameAnalytics("configureUserId", "user1234567879");
 ```
 
 #### Specifying allowed values
@@ -39,11 +42,19 @@ For certain types it is required to define a whitelist containing possible uniqu
 &nbsp;
 
 ``` javascript
-ga.GameAnalytics.configureAvailableResourceCurrencies(["gems", "gold"]);
-ga.GameAnalytics.configureAvailableResourceItemTypes(["boost", "lives"]);
-ga.GameAnalytics.configureAvailableCustomDimensions01(["ninja", "samurai"]);
-ga.GameAnalytics.configureAvailableCustomDimensions02(["whale", "dolphin"]);
-ga.GameAnalytics.configureAvailableCustomDimensions03(["horde", "alliance"]);
+<!-- Traditional way -->
+gameanalytics.GameAnalytics.configureAvailableResourceCurrencies(["gems", "gold"]);
+gameanalytics.GameAnalytics.configureAvailableResourceItemTypes(["boost", "lives"]);
+gameanalytics.GameAnalytics.configureAvailableCustomDimensions01(["ninja", "samurai"]);
+gameanalytics.GameAnalytics.configureAvailableCustomDimensions02(["whale", "dolphin"]);
+gameanalytics.GameAnalytics.configureAvailableCustomDimensions03(["horde", "alliance"]);
+
+<!-- Command queue -->
+GameAnalytics("configureAvailableResourceCurrencies", ["gems", "gold"]);
+GameAnalytics("configureAvailableResourceItemTypes", ["boost", "lives"]);
+GameAnalytics("configureAvailableCustomDimensions01", ["ninja", "samurai"]);
+GameAnalytics("configureAvailableCustomDimensions02", ["whale", "dolphin"]);
+GameAnalytics("configureAvailableCustomDimensions03", ["horde", "alliance"]);
 ```
 
 &nbsp;
