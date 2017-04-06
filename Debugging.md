@@ -11,7 +11,10 @@ Short messages will be output when enabled explaining when some action is being 
 Enable info log when implementing the SDK - remember to **turn it off** in production!
 
 ``` javascript
-ga.GameAnalytics.setEnabledInfoLog(true);
+<!-- Traditional way -->
+gameanalytics.GameAnalytics.setEnabledInfoLog(true);
+<!-- Command queue -->
+GameAnalytics("setEnabledInfoLog", true);
 ```
 
 ``` ShellSession
@@ -27,19 +30,31 @@ Console output when each event is added (all fields) in JSON string format. This
 Enable verbose log when troubleshooting events.
 
 ``` javascript
-ga.GameAnalytics.setEnabledVerboseLog(true);
+<!-- Traditional way -->
+gameanalytics.GameAnalytics.setEnabledVerboseLog(true);
+<!-- Command queue -->
+GameAnalytics("setEnabledVerboseLog", true);
 ```
 
 This can result in a lot of text. When troubleshooting/debugging events it is therefore recommended to enable/disable when performing the action that need inspection.
 
 Troubleshooting example.
 ``` javascript
+ <!-- Tradional way -->
  // enable verbose log
- ga.GameAnalytics.setEnabledVerboseLog(true);
+ gameanalytics.GameAnalytics.setEnabledVerboseLog(true);
  // add event you need to troubleshoot / inspect
- ga.GameAnalytics.addDesignEvent("Some:Event", 100);
+ gameanalytics.GameAnalytics.addDesignEvent("Some:Event", 100);
  // disable verbose log 
- ga.GameAnalytics.setEnabledVerboseLog(false);
+ gameanalytics.GameAnalytics.setEnabledVerboseLog(false);
+
+ <!-- Command queue -->
+ // enable verbose log
+ GameAnalytics("setEnabledVerboseLog", true);
+ // add event you need to troubleshoot / inspect
+ GameAnalytics("addDesignEvent", "Some:Event", 100);
+ // disable verbose log 
+ GameAnalytics("setEnabledVerboseLog", false);
 ```
 
 &nbsp;
