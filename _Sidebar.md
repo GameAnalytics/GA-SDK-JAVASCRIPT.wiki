@@ -3,7 +3,7 @@
 SETUP
 ----------------------------------
 - [Download and Installation](Download-and-Installation)
-- [GameAnalytics command queue](GameAnalytics-command-queue)
+- [GA command queue](GameAnalytics-command-queue)
 - [How to build](How-to-build)
 
 INITIALIZE SDK
