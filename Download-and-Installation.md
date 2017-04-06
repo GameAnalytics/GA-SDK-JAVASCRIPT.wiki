@@ -53,6 +53,22 @@ The above code does four main things:
 3. Adds a command to the **GameAnalytics()** command queue to enable info logging.
 4. Adds another command to the **GameAnalytics()** command queue to initialize the SDK (replace **GAME_KEY** and **SECRET_KEY** with your actual keys).
 
+#### Alternative async GA snippet
+While the JavaScript GA snippet described above ensures the script will be loaded and executed asynchronously on all browsers, it has the disadvantage of not allowing modern browsers to preload the script.
+
+The alternative async GA snippet below adds support for preloading, which will provide a small performance boost on modern browsers, but can degrade to synchronous loading and execution on IE 9 and older mobile browsers that do not recognize the async script attribute. Only use this tracking snippet if your visitors primarily use modern browsers to access your site.
+
+``` javascript
+<!-- GameAnalytics -->
+<script>
+window.GameAnalytics=window.GameAnalytics||function(){(GameAnalytics.q=GameAnalytics.q||[]).push(arguments)};
+GameAnalytics("setEnabledInfoLog", true);
+GameAnalytics("initialize", "GAME_KEY", "SECRET_KEY");
+</script>
+<script async src='http://download.gameanalytics.com/js/GameAnalytics.js'></script>
+<!-- End GameAnalytics -->
+```
+
 &nbsp;
 
 [**NEXT &nbsp;→**](How-to-build)
