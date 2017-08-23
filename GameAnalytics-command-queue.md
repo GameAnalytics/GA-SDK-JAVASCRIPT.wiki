@@ -1,4 +1,4 @@
-The [JavaScript GA snippet](Download-and-Installation#the-javascript-ga-snippet) defines a global ga function known as the "command queue". It's called the command queue because rather than executing the commands it receives immediately, it adds them to a queue that delays execution until the analytics.js library is fully loaded.
+The [JavaScript GA snippet](Download-and-Installation#the-javascript-ga-snippet) defines a global ga function known as the "command queue". It's called the command queue because rather than executing the commands it receives immediately, it adds them to a queue that delays execution until the GameAnalytics.js library is fully loaded.
 
 In JavaScript, functions are also objects, which means they can contain properties. The GA snippet defines a **q** property on the **GameAnalytics** function object as an empty array. Prior to the GameAnalytics.js library being loaded, calling the ga() function appends the list of arguments passed to the **GameAnalytics()** function to the end of the **q** array.
 
