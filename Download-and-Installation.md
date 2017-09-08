@@ -32,7 +32,7 @@ var gameanalytics = require('gameanalytics');
 gameanalytics .GameAnalytics.setEnabledInfoLog(true);
 ```
 
-> ⚠️ 
+> ⚠️     
 > NOTE: The SDK still expects to be run in a browser environment where the navigator object is defined
 
 ### The JavaScript GA snippet
