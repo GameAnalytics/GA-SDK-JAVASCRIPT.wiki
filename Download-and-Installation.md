@@ -18,7 +18,7 @@ or
 
 ### npm
 
-If you use Node.js you can also install the SDK via npm:
+If you use node packages you can also install the SDK via npm:
 
 ``` shell
 npm install gameanalytics
@@ -31,6 +31,9 @@ var gameanalytics = require('gameanalytics');
 
 gameanalytics .GameAnalytics.setEnabledInfoLog(true);
 ```
+
+> ⚠️ 
+> NOTE: The SDK still expects to be run in a browser environment where the navigator object is defined
 
 ### The JavaScript GA snippet
 It is also possible to use the following snippet to asynchronously load GameAnalytics SDK when your website loads and still be able to configure, initialize and send events before the SDK is fully loaded (just like you can do with Google Analytics). The code should be added near the top of the **<head>** tag and before any other script or CSS tags:
